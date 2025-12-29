@@ -9,23 +9,23 @@ const Footer: React.FC = () => {
         <li><Link to="/mens">Men's Clothing</Link></li>
         <li><Link to="/womens">Women's Clothing</Link></li>
         <li><Link to="/childrens">Children's Clothing</Link></li>
-        <li><a href="#accessories">Accessories</a></li>
+        <li><Link to="/accessories">Accessories</Link></li>
       </ul>
       
       <ul className="helpful-links">
         <li><h3>Helpful Links</h3></li>
         <li><Link to="/">Home</Link></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Contact</a></li>
+        <li><Link to="/">About</Link></li>
+        <li><Link to="/">Contact</Link></li>
       </ul>
       
       <ul className="patners">
         <li><h3>Partners</h3></li>
-        <li><a href="#">Zara</a></li>
-        <li><a href="#">Pantaloons</a></li>
-        <li><a href="#">Levis</a></li>
-        <li><a href="#">Ucb</a></li>
-        <li><a href="#">+ Many More</a></li>
+        <li><span style={{ cursor: 'default' }}>Zara</span></li>
+        <li><span style={{ cursor: 'default' }}>Pantaloons</span></li>
+        <li><span style={{ cursor: 'default' }}>Levis</span></li>
+        <li><span style={{ cursor: 'default' }}>Ucb</span></li>
+        <li><span style={{ cursor: 'default' }}>+ Many More</span></li>
       </ul>
       
       <ul className="address">

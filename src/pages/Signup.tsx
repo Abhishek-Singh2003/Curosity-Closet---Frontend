@@ -177,7 +177,7 @@ const Signup: React.FC = () => {
                 justifyContent: 'center',
                 gap: '1rem'
               }}>
-                <a href="#" className="social-icon" title="Signup with Google" style={{
+                <button type="button" className="social-icon" title="Signup with Google" style={{
                   width: '2.5rem',
                   height: '2.5rem',
                   borderRadius: '50%',
@@ -186,12 +186,13 @@ const Signup: React.FC = () => {
                   justifyContent: 'center',
                   backgroundColor: '#f9f9f9',
                   color: '#333',
-                  textDecoration: 'none',
+                  border: 'none',
+                  cursor: 'pointer',
                   transition: 'all 0.3s ease'
                 }}>
                   <i className="fab fa-google"></i>
-                </a>
-                <a href="#" className="social-icon" title="Signup with Facebook" style={{
+                </button>
+                <button type="button" className="social-icon" title="Signup with Facebook" style={{
                   width: '2.5rem',
                   height: '2.5rem',
                   borderRadius: '50%',
@@ -200,12 +201,13 @@ const Signup: React.FC = () => {
                   justifyContent: 'center',
                   backgroundColor: '#f9f9f9',
                   color: '#333',
-                  textDecoration: 'none',
+                  border: 'none',
+                  cursor: 'pointer',
                   transition: 'all 0.3s ease'
                 }}>
                   <i className="fab fa-facebook-f"></i>
-                </a>
-                <a href="#" className="social-icon" title="Signup with Twitter" style={{
+                </button>
+                <button type="button" className="social-icon" title="Signup with Twitter" style={{
                   width: '2.5rem',
                   height: '2.5rem',
                   borderRadius: '50%',
@@ -214,11 +216,12 @@ const Signup: React.FC = () => {
                   justifyContent: 'center',
                   backgroundColor: '#f9f9f9',
                   color: '#333',
-                  textDecoration: 'none',
+                  border: 'none',
+                  cursor: 'pointer',
                   transition: 'all 0.3s ease'
                 }}>
                   <i className="fab fa-twitter"></i>
-                </a>
+                </button>
               </div>
             </div>
 

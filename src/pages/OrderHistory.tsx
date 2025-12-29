@@ -59,7 +59,6 @@ const OrderHistory: React.FC = () => {
   };
 
   const isDelivered = (orderDate: string) => {
-    const order = new Date(orderDate);
     const delivery = new Date(orderDate);
     delivery.setDate(delivery.getDate() + 4);
     const today = new Date();
@@ -121,7 +120,6 @@ const OrderHistory: React.FC = () => {
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0' }}>
             {Object.entries(groupedOrders).map(([orderId, items]) => {
               const orderDate = items[0].purchaseDate;
-              const totalPrice = items.reduce((sum, item) => sum + (item.productPrice * item.quantity), 0);
               
               return (
                 <div key={orderId}>

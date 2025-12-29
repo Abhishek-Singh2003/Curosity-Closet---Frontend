@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
 
 const Cart: React.FC = () => {
-  const { cart, removeFromCart, updateQuantity, clearCart, cartCount } = useCart();
+  const { cart, removeFromCart, updateQuantity, clearCart } = useCart();
   const navigate = useNavigate();
 
   const showNotification = (message: string) => {

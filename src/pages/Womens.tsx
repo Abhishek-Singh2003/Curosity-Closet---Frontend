@@ -25,6 +25,7 @@ const Womens: React.FC = () => {
 
   useEffect(() => {
     filterAndSortProducts();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [products, categoryFilter, priceFilter, sortBy]);
 
   const fetchWomensProducts = async () => {

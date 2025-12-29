@@ -24,6 +24,7 @@ const Accessories: React.FC = () => {
 
   useEffect(() => {
     filterAndSortProducts();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [products, categoryFilter, priceFilter, sortBy]);
 
   const fetchAccessories = () => {

@@ -25,6 +25,7 @@ const Childrens: React.FC = () => {
 
   useEffect(() => {
     filterAndSortProducts();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [products, ageFilter, priceFilter, sortBy]);
 
   const fetchChildrensProducts = () => {
